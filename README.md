@@ -62,6 +62,9 @@ route_planner.exe
 ```bash
 ./route_planner
 ```
+## Project Demo
+
+![Smart Route Planner Demo](assets/demo.png)
 
 ## Future Improvements
 
